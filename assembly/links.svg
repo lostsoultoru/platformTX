@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="680" viewBox="0 0 1140 680" font-family="Arial, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="42" font-size="24" font-weight="bold" fill="#222">Кабели между платами   /   4 × JST-XH 5</text>
+<text x="40" y="68" font-size="13" fill="#555">Слева плата 1 (KS0323), справа плата 2 (60 × 80 мм). Прямые кабели 1A, 1B, 2A и 2B.</text>
+<g transform="translate(40,90)">
+<rect width="520" height="250" rx="0" fill="#fff" stroke="#b0bec5" stroke-width="1.5"/>
+<rect x="12" y="12" width="120" height="30" rx="0" fill="#ff6f00"/>
+<text x="72" y="33" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">КАБЕЛЬ 1A</text>
+<text x="146" y="32" font-size="13" fill="#333">СВЯЗЬ 1, разъём A (контакты 1–5)</text>
+<text x="20" y="66" font-size="11" fill="#666">плата 1</text>
+<text x="500" y="66" font-size="11" fill="#666" text-anchor="end">плата 2</text>
+<line x1="62" y1="88" x2="458" y2="88" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="76" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="2.5"/>
+<text x="41" y="93" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="458" y="76" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="2.5"/>
+<text x="479" y="93" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="175" y="77" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="93" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">A3 · M1 GAS</text>
+<line x1="62" y1="120" x2="458" y2="120" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="108" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="125" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<rect x="458" y="108" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="125" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<rect x="175" y="109" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="125" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">D2 · M1 DIR</text>
+<line x1="62" y1="152" x2="458" y2="152" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="140" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="157" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3</text>
+<rect x="458" y="140" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="157" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3</text>
+<rect x="175" y="141" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="157" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">D4 · M1 BRK</text>
+<line x1="62" y1="184" x2="458" y2="184" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="172" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="189" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="458" y="172" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="189" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="175" y="173" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="189" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">A2 · M2 GAS</text>
+<line x1="62" y1="216" x2="458" y2="216" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="204" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="221" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="458" y="204" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="221" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="175" y="205" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="221" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">D5 · M2 DIR</text>
+</g>
+<g transform="translate(580,90)">
+<rect width="520" height="250" rx="0" fill="#fff" stroke="#b0bec5" stroke-width="1.5"/>
+<rect x="12" y="12" width="120" height="30" rx="0" fill="#ff6f00"/>
+<text x="72" y="33" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">КАБЕЛЬ 1B</text>
+<text x="146" y="32" font-size="13" fill="#333">СВЯЗЬ 1, разъём B (контакты 6–10)</text>
+<text x="20" y="66" font-size="11" fill="#666">плата 1</text>
+<text x="500" y="66" font-size="11" fill="#666" text-anchor="end">плата 2</text>
+<line x1="62" y1="88" x2="458" y2="88" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="76" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="2.5"/>
+<text x="41" y="93" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="458" y="76" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="2.5"/>
+<text x="479" y="93" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="175" y="77" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="93" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">D6 · M2 BRK</text>
+<line x1="62" y1="120" x2="458" y2="120" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="108" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="125" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<rect x="458" y="108" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="125" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<rect x="175" y="109" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="125" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">A1 · M3 GAS</text>
+<line x1="62" y1="152" x2="458" y2="152" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="140" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="157" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3</text>
+<rect x="458" y="140" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="157" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3</text>
+<rect x="175" y="141" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="157" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">D7 · M3 DIR</text>
+<line x1="62" y1="184" x2="458" y2="184" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="172" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="189" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="458" y="172" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="189" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="175" y="173" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="189" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">D8 · M3 BRK</text>
+<line x1="62" y1="216" x2="458" y2="216" stroke="#212121" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="204" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="221" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="458" y="204" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="221" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="175" y="205" width="170" height="22" rx="0" fill="#212121" stroke="#fff" stroke-width="2"/>
+<text x="260" y="221" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">GND</text>
+</g>
+<g transform="translate(40,360)">
+<rect width="520" height="250" rx="0" fill="#fff" stroke="#b0bec5" stroke-width="1.5"/>
+<rect x="12" y="12" width="120" height="30" rx="0" fill="#ff6f00"/>
+<text x="72" y="33" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">КАБЕЛЬ 2A</text>
+<text x="146" y="32" font-size="13" fill="#333">СВЯЗЬ 2, разъём A (контакты 1–5)</text>
+<text x="20" y="66" font-size="11" fill="#666">плата 1</text>
+<text x="500" y="66" font-size="11" fill="#666" text-anchor="end">плата 2</text>
+<line x1="62" y1="88" x2="458" y2="88" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="76" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="2.5"/>
+<text x="41" y="93" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="458" y="76" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="2.5"/>
+<text x="479" y="93" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="175" y="77" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="93" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">A0 · M4 GAS</text>
+<line x1="62" y1="120" x2="458" y2="120" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="108" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="125" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<rect x="458" y="108" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="125" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<rect x="175" y="109" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="125" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">D9 · M4 DIR</text>
+<line x1="62" y1="152" x2="458" y2="152" stroke="#2e7d32" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="140" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="157" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3</text>
+<rect x="458" y="140" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="157" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3</text>
+<rect x="175" y="141" width="170" height="22" rx="0" fill="#2e7d32" stroke="#fff" stroke-width="2"/>
+<text x="260" y="157" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">D10 · M4 BRK</text>
+<line x1="62" y1="184" x2="458" y2="184" stroke="#fbc02d" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="172" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="189" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="458" y="172" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="189" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="175" y="173" width="170" height="22" rx="0" fill="#fbc02d" stroke="#fff" stroke-width="2"/>
+<text x="260" y="189" font-size="12" font-weight="bold" fill="#111" text-anchor="middle">VBAT_SENSE → A5</text>
+<line x1="62" y1="216" x2="458" y2="216" stroke="#e53935" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="204" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="221" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="458" y="204" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="221" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="175" y="205" width="170" height="22" rx="0" fill="#e53935" stroke="#fff" stroke-width="2"/>
+<text x="260" y="221" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">+5V</text>
+</g>
+<g transform="translate(580,360)">
+<rect width="520" height="250" rx="0" fill="#fff" stroke="#b0bec5" stroke-width="1.5"/>
+<rect x="12" y="12" width="120" height="30" rx="0" fill="#ff6f00"/>
+<text x="72" y="33" font-size="16" font-weight="bold" fill="#fff" text-anchor="middle">КАБЕЛЬ 2B</text>
+<text x="146" y="32" font-size="13" fill="#333">СВЯЗЬ 2, разъём B (контакты 6–10)</text>
+<text x="20" y="66" font-size="11" fill="#666">плата 1</text>
+<text x="500" y="66" font-size="11" fill="#666" text-anchor="end">плата 2</text>
+<line x1="62" y1="88" x2="458" y2="88" stroke="#e53935" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="76" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="2.5"/>
+<text x="41" y="93" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="458" y="76" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="2.5"/>
+<text x="479" y="93" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1</text>
+<rect x="175" y="77" width="170" height="22" rx="0" fill="#e53935" stroke="#fff" stroke-width="2"/>
+<text x="260" y="93" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">+5V</text>
+<line x1="62" y1="120" x2="458" y2="120" stroke="#e53935" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="108" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="125" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<rect x="458" y="108" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="125" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2</text>
+<rect x="175" y="109" width="170" height="22" rx="0" fill="#e53935" stroke="#fff" stroke-width="2"/>
+<text x="260" y="125" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">+5V</text>
+<line x1="62" y1="152" x2="458" y2="152" stroke="#212121" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="140" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="157" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3</text>
+<rect x="458" y="140" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="157" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3</text>
+<rect x="175" y="141" width="170" height="22" rx="0" fill="#212121" stroke="#fff" stroke-width="2"/>
+<text x="260" y="157" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">GND</text>
+<line x1="62" y1="184" x2="458" y2="184" stroke="#212121" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="172" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="189" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="458" y="172" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="189" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">4</text>
+<rect x="175" y="173" width="170" height="22" rx="0" fill="#212121" stroke="#fff" stroke-width="2"/>
+<text x="260" y="189" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">GND</text>
+<line x1="62" y1="216" x2="458" y2="216" stroke="#212121" stroke-width="6" stroke-linecap="round"/>
+<rect x="20" y="204" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="41" y="221" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="458" y="204" width="42" height="24" rx="0" fill="#eceff1" stroke="#455a64" stroke-width="1"/>
+<text x="479" y="221" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">5</text>
+<rect x="175" y="205" width="170" height="22" rx="0" fill="#212121" stroke="#fff" stroke-width="2"/>
+<text x="260" y="221" font-size="12" font-weight="bold" fill="#fff" text-anchor="middle">GND</text>
+</g>
+<text x="40" y="646" font-size="12" fill="#555">Первый вывод отмечен квадратом. Красный +5V, чёрный GND, жёлтый VBAT, зелёный: сигналы драйверов. «M1 GAS» = газ мотора M1 (J_DRV1).</text>
+<text x="40" y="666" font-size="13" font-weight="bold" fill="#b71c1c">Оставьте петлю 3–5 см. Закрепите жгут стяжками в 1–2 см от разъёмов с обеих сторон.</text>
+</svg>
