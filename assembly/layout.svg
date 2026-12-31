@@ -189,7 +189,7 @@
 <rect x="126.64" y="110.71" width="3.86" height="16.43" rx="1" fill="#364957" stroke="#2B3138" stroke-width="0.2"/>
 <rect x="131.21" y="110.71" width="3.86" height="16.43" rx="1" fill="#364957" stroke="#2B3138" stroke-width="0.2"/>
 <rect x="135.79" y="110.71" width="3.86" height="16.43" rx="1" fill="#364957" stroke="#2B3138" stroke-width="0.2"/>
-<text x="117.14" y="106.73" font-family="Arial, sans-serif" font-size="2.2" text-anchor="middle" fill="#FFFFFF" font-weight="bold">АКБ 10S1P 18650 · 36 В</text>
+<text x="117.14" y="106.73" font-family="Arial, sans-serif" font-size="2.2" text-anchor="middle" fill="#FFFFFF" font-weight="bold">АКБ 10S2P · 36 В · 4,4 А·ч</text>
 <polyline points="147.14,108.57 147.14,116.43 142.14,116.43" fill="none" stroke="#1A1A1A" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
 <polyline points="147.14,107.14 147.14,115.00 142.14,115.00" fill="none" stroke="#C62828" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="144.29" y="108.57" width="5.71" height="4.29" rx="0.5" fill="#F2C230" stroke="#141a20" stroke-width="0.25"/>
@@ -414,7 +414,7 @@
 <circle cx="274.60" cy="52.70" r="2.30" fill="#ffffff" stroke="#141a20" stroke-width="0.35"/>
 <text x="274.60" y="53.65" font-family="Arial, sans-serif" font-size="2.7" text-anchor="middle" fill="#141a20" font-weight="bold">4</text>
 <text x="279.00" y="53.60" font-family="Arial, sans-serif" font-size="2.35" text-anchor="start" fill="#141a20" font-weight="bold">Драйвер ZS-X11H в держателе</text>
-<text x="279.00" y="56.70" font-family="Arial, sans-serif" font-size="2.0" text-anchor="start" fill="#313c44" font-weight="normal">M1 лев. зад, M2 лев. перед, M3 и M4 правые</text>
+<text x="279.00" y="56.70" font-family="Arial, sans-serif" font-size="2.0" text-anchor="start" fill="#313c44" font-weight="normal">M1 лев. зад, M2 лев. перед, M3 прав. перед, M4 прав. зад</text>
 <circle cx="274.60" cy="60.90" r="2.30" fill="#ffffff" stroke="#141a20" stroke-width="0.35"/>
 <text x="274.60" y="61.85" font-family="Arial, sans-serif" font-size="2.7" text-anchor="middle" fill="#141a20" font-weight="bold">5</text>
 <text x="279.00" y="61.80" font-family="Arial, sans-serif" font-size="2.35" text-anchor="start" fill="#141a20" font-weight="bold">Блок управления, корпус 208 × 77 (+ушки)</text>
@@ -425,8 +425,8 @@
 <text x="279.00" y="73.10" font-family="Arial, sans-serif" font-size="2.0" text-anchor="start" fill="#313c44" font-weight="normal">левый борт 12 AWG, правый борт 14 AWG</text>
 <circle cx="274.60" cy="77.30" r="2.30" fill="#ffffff" stroke="#141a20" stroke-width="0.35"/>
 <text x="274.60" y="78.25" font-family="Arial, sans-serif" font-size="2.7" text-anchor="middle" fill="#141a20" font-weight="bold">7</text>
-<text x="279.00" y="78.20" font-family="Arial, sans-serif" font-size="2.35" text-anchor="start" fill="#141a20" font-weight="bold">АКБ 10S1P 18650, 36 В (42 В полная), от гироборда</text>
-<text x="279.00" y="81.30" font-family="Arial, sans-serif" font-size="2.0" text-anchor="start" fill="#313c44" font-weight="normal">положение ориентировочное, ±10 мм; ёмкость неизвестна</text>
+<text x="279.00" y="78.20" font-family="Arial, sans-serif" font-size="2.35" text-anchor="start" fill="#141a20" font-weight="bold">АКБ 10S2P, 36 В (42 В полная), 4,4 А·ч</text>
+<text x="279.00" y="81.30" font-family="Arial, sans-serif" font-size="2.0" text-anchor="start" fill="#313c44" font-weight="normal">положение ориентировочное, ±10 мм; размер 135 × 90 × 60 мм</text>
 <circle cx="274.60" cy="85.50" r="2.30" fill="#ffffff" stroke="#141a20" stroke-width="0.35"/>
 <text x="274.60" y="86.45" font-family="Arial, sans-serif" font-size="2.7" text-anchor="middle" fill="#141a20" font-weight="bold">8</text>
 <text x="279.00" y="86.40" font-family="Arial, sans-serif" font-size="2.35" text-anchor="start" fill="#141a20" font-weight="bold">E32-433T30D + T-антенна, держатель</text>
@@ -488,6 +488,6 @@
 <text x="292.00" y="186.20" font-family="Arial, sans-serif" font-size="2.2" text-anchor="start" fill="#141a20" font-weight="normal">Зона 100 мм: драйверы, разветвитель (антенну E32 не ставить)</text>
 <text x="272.00" y="193.40" font-family="Arial, sans-serif" font-size="3.6" text-anchor="start" fill="#784319" font-weight="bold">Примечания</text>
 <text x="272.00" y="198.90" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">•  В силовой цепи АКБ отсутствуют выключатель и предохранитель.</text>
-<text x="272.00" y="203.30" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">•  M3 и M4 показаны условно. Порядок подключения определяется по кабелям.</text>
+<text x="272.00" y="203.30" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">•  Драйвер M3 на прототип ещё не установлен.</text>
 <text x="272.00" y="207.70" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">•  Для камеры, передатчика и датчиков показаны места установки.</text>
 </svg>

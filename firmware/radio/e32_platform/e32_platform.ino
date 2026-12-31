@@ -6,7 +6,7 @@
     E32:   VCC -> 5V, GND -> GND, M0 -> GND, M1 -> GND
            TXD -> D15 (RX3)     RXD -> D14 (TX3)     AUX -> D12
 
-    ZS-X11H        A лев. зад    B лев. перед  C правый    D правый
+    ZS-X11H        A лев. зад    B лев. перед  C прав. перед  D прав. зад
     разъём шилда     J_DRV1        J_DRV2        J_DRV3      J_DRV4
       0-5V (газ)       A3            A2            A1          A0     программный PWM ~490 Гц
       Z/F  (DIR)       D2            D5            D7          D9     5 В = вперёд, GND = назад
@@ -172,7 +172,7 @@ void buzzSave() {
 
 // моторы: настройки
 const uint8_t NUM_MOTORS = 4;
-//                                  A лев.зад    B лев.перед  C правый   D правый
+//                                  A лев.зад    B лев.перед  C прав.пер.  D прав.зад
 const uint8_t PIN_GAS[NUM_MOTORS]   = {A3,          A2,           A1,        A0};
 const uint8_t PIN_DIR[NUM_MOTORS]   = {2,           5,            7,         9};
 const uint8_t PIN_BRAKE[NUM_MOTORS] = {4,           6,            8,         10};

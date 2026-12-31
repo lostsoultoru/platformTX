@@ -368,7 +368,7 @@
 <text x="222.00" y="173.60" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">6.</text>
 <text x="227.00" y="173.60" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">Торец оси не закрывать: из него выходят провода мотора.</text>
 <text x="222.00" y="178.20" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">7.</text>
-<text x="227.00" y="178.20" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">M1 слева сзади, M2 слева спереди. Порядок M3 и M4 справа определяется по кабелям.</text>
+<text x="227.00" y="178.20" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">M1 слева сзади, M2 слева спереди. M3 справа спереди, M4 справа сзади.</text>
 <text x="222.00" y="182.80" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">8.</text>
 <text x="227.00" y="182.80" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">У каждого мотора свой драйвер. Параллельное подключение моторов запрещено.</text>
 <text x="222.00" y="187.40" font-family="Arial, sans-serif" font-size="2.05" text-anchor="start" fill="#141a20" font-weight="normal">9.</text>
