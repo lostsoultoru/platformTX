@@ -1,7 +1,7 @@
 # platformTX
 
 <p>
-<img src="https://img.shields.io/badge/status-in%20development-f0743f" alt="В разработке">
+<img src="https://img.shields.io/badge/status-v0.5%20%C2%B7%20in%20development-f0743f" alt="Версия 0.5, в разработке">
 <img src="https://img.shields.io/badge/board-Arduino%20Mega%202560-00979d" alt="Arduino Mega 2560">
 <img src="https://img.shields.io/badge/radio-LoRa%20433%20MHz-3b82f6" alt="LoRa 433 МГц">
 <img src="https://img.shields.io/badge/license-MIT%20%2F%20CERN--OHL--P-6b7280" alt="MIT и CERN-OHL-P">
